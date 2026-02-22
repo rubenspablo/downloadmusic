@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YT Music Downloader</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>YT Music<span>.</span></h1>
+            <p>Baixe suas músicas favoritas instantaneamente</p>
+        </header>
+
+        <main>
+            <div class="options-group">
+                <div class="selector-container">
+                    <label>Tipo:</label>
+                    <div class="type-selectors">
+                        <button class="type-btn active" data-type="audio">Áudio</button>
+                        <button class="type-btn" data-type="video">Vídeo</button>
+                    </div>
+                </div>
+                <div class="selector-container">
+                    <label>Formato:</label>
+                    <select id="format-select">
+                        <option value="mp3">MP3</option>
+                        <option value="wav">WAV</option>
+                        <option value="best">Original (HQ)</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="input-group">
+                <input type="text" id="url-input" placeholder="Cole o link do YouTube aqui..." autocomplete="off">
+                <button id="download-btn">
+                    <span class="btn-text">Baixar</span>
+                    <div class="loader" id="btn-loader"></div>
+                </button>
+            </div>
+
+            <div id="status-card" class="status-card hidden">
+                <div class="video-info">
+                    <img id="video-thumb" src="" alt="Thumbnail">
+                    <div class="video-details">
+                        <h3 id="video-title">Título do Vídeo</h3>
+                        <p id="video-uploader">Canal</p>
+                    </div>
+                </div>
+                <div class="progress-container">
+                    <div class="progress-bar">
+                        <div id="progress-fill" class="progress-fill"></div>
+                    </div>
+                    <span id="status-text">Processando...</span>
+                </div>
+            </div>
+
+            <div id="error-msg" class="error-msg hidden"></div>
+        </main>
+
+        <footer>
+            <p>&copy; 2024 YT Music Downloader • Premium Experience</p>
+        </footer>
+    </div>
+    <script src="/static/script.js?v=2"></script>
+</body>
+
+</html>
